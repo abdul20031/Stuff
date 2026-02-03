@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>💖 Valentine?</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive;
+      background: pink;
+      text-align: center;
+      padding-top: 100px;
+    }
+    button {
+      font-size: 20px;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 20px;
+      background: red;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>💌 Will you be my Valentine? 💌</h1>
+  <button onclick="alert('YAY!!! 💖💖💖')">Yes 💕</button>
+</body>
+</html>
